@@ -1,0 +1,12 @@
+Welcome to the sonar_install wiki!
+
+
+<h1> Instalação do Plugin </h1>
+
+#  Faça o clone do repositório
+<code> git clone https://github.com/levimoraes/sonar_install </code>
+# Altere o arquivo <code> git-script </code> para que o plugin procure o projeto que se deseja analisar
+# Mova o arquivo _git-script_ para a pasta do sonar-scanner-2.8/bin/
+<code>sudo mv git-script /opt/USER/sonar-scanner-2.8/bin/ </code>
+# Execute o plugin com o comando
+<code> git script </code>
